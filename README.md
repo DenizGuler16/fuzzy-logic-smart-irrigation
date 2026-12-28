@@ -97,6 +97,31 @@ Here, $M_k$ is soil moisture, $T_k$ is the applied duration in minutes, $\alpha=
 
 For an initial moisture of 25% and temperature of 30 °C, the simulated moisture approached approximately **79.7% after 20 steps**. The saved FIS and in-memory FIS also returned approximately 16.6379 minutes at the selected 25%, 32 °C test point, verifying that test of the saved model.
 
+## Original MATLAB visual results
+
+These nine figures were exported from the academic MATLAB project. They show simulated controller behavior, not physical sensor readings or field measurements.
+
+### Control surface
+
+![Original MATLAB fuzzy irrigation control surface](04_Control_Surface.png)
+
+### Initial versus improved controller
+
+![Original MATLAB initial versus improved controller](05_Initial_vs_Improved.png)
+
+### Simulated closed-loop response
+
+| Soil moisture response | Irrigation duration response |
+| --- | --- |
+| ![Original MATLAB soil moisture response](06_Soil_Moisture_Response.png) | ![Original MATLAB irrigation duration response](07_Irrigation_Duration_Response.png) |
+
+Additional original figures:
+- [Soil moisture membership functions](01_Soil_Moisture_MF.png)
+- [Temperature membership functions](02_Temperature_MF.png)
+- [Irrigation duration membership functions](03_Irrigation_Duration_MF.png)
+- [Different initial moisture conditions](08_Different_Initial_Conditions.png)
+- [Different temperature conditions](09_Different_Temperatures.png)
+
 ## My contribution
 
 As part of a two-person academic team, I worked on the MATLAB model, membership functions and rules, simulation tests, and technical reporting.
