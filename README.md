@@ -107,7 +107,15 @@ This is a software-only model. No physical soil sensors, pump, water flow measur
 
 ## Repository scope
 
-This public technical case study uses the final MTE422 report and FIS model as its source of project facts. The original MATLAB scripts, FIS file and academic submission are not included here. Simulation results are reported, not claimed as independent measurements.
+This public technical case study uses the final MTE422 report and FIS model as its source of project facts. The repository now includes the original final MATLAB script and FIS model with publication permission. The full academic submission and personal information are not included. Simulation results are reported, not claimed as independent measurements.
+
+### Source files and reproduction
+
+- [Smart_Irrigation_Final.m](Smart_Irrigation_Final.m) — builds the Mamdani controller, evaluates input scenarios, runs the simplified simulations and exports figures.
+- [SmartIrrigation_Final.fis](SmartIrrigation_Final.fis) — final fuzzy inference system.
+- Requirements: MATLAB with Fuzzy Logic Toolbox. Run `Smart_Irrigation_Final.m` in its working folder. The script saves the FIS and generated PNG figures in that folder and verifies the reloaded FIS against the original for a selected input.
+
+These are preserved academic project files; an independent execution of the shared copy was not verified during publication.
 
 ## Technical references
 
